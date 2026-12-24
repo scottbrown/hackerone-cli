@@ -33,7 +33,7 @@ jobs:
           go install github.com/CycloneDX/cyclonedx-gomod/cmd/cyclonedx-gomod@latest
           task sbom
       - name: Create Release
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@v3.0.6
         with:
           draft: true
           files: |
@@ -164,7 +164,7 @@ jobs:
         if: always()
         run: security delete-keychain $RUNNER_TEMP/signing.keychain-db
       - name: Upload macOS artifacts to Release
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@v3.0.6
         with:
           draft: true
           files: |
